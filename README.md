@@ -1,111 +1,55 @@
-<h1 align="center">Hi, I'm Adeepa Perera 👋</h1>
-
-<h3 align="center">
-Computer Science & Engineering Undergraduate
-</h3>
-
-<p align="center">
-University of Moratuwa | Sri Lanka
-</p>
-
-<p align="center">
+<h1 align="center">Hi, I'm Adeepa Perera 👋</h1><h3 align="center">Computer Science & Engineering Undergraduate</h3><p align="center">University of Moratuwa | Sri Lanka</p><p align="center">
   <a href="https://www.linkedin.com/in/adeepa-shashiprabhath-4a8024309/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-</p>
+</p>About Me
+I'm a Computer Science and Engineering undergraduate at the University of Moratuwa with experience in full-stack software development and a growing interest in AI engineering, distributed systems and cloud technologies.
 
----
-
-## About Me
-
-I'm a Computer Science and Engineering undergraduate at the
-University of Moratuwa with experience in full-stack software
-development and a growing interest in AI engineering,
-distributed systems and cloud technologies.
-
-I enjoy building software that solves real-world problems,
-exploring system architecture and improving application
-performance and reliability.
-
+I enjoy building software that solves real-world problems, exploring system architecture and improving application performance and reliability.
 - 🎓 BSc (Hons) in Computer Science & Engineering
 - 💼 Former Software Engineering Intern at SenzMate
 - 🔭 Working on real-time automated pickleball scoring
-- 🌱 Currently exploring AI Engineering, AWS and DevOps
 - 💡 Interested in system design and scalable applications
-- ♟️ Competitive chess player and chess coach
+Technical Skills
+Programming Languages
 
----
+Frontend Development
 
-## Technical Skills
+Backend Development
 
-### Programming Languages
+Databases
 
-[![Languages](https://skillicons.dev/icons?i=java,python,js,cpp)](https://skillicons.dev)
+AI & Computer Vision
 
-### Frontend Development
+DevOps & Development Tools
 
-[![Frontend](https://skillicons.dev/icons?i=react,tailwind,vite)](https://skillicons.dev)
+Additional Knowledge
+I’m also familiar with AI engineering and retrieval-augmented generation (RAG), cloud infrastructure on AWS, DevOps practices including CI/CD, Kubernetes, distributed systems and system design.
+Featured Projects
+Real-Time Automated Pickleball Scoring System
+Our team is building a two-camera system to score pickleball matches in real time. My work focuses on detecting court lines, mapping them to a standard court and identifying rule violations from player movements.
 
-### Backend Development
+Python, OpenCV, NumPy, PyTorch, YOLO
+TermiteCom — Pest Control Management System
+I built a system that lets branch teams manage inspections, prepare quotations, assign technicians and issue invoices and warranties. Role-based permissions control which records each team member can access.
 
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,spring)](https://skillicons.dev)
+React, Node.js, Express, PostgreSQL, Prisma
+Browns Asset Management System (BAMS)
+I designed web and mobile workflows for hotel staff to track assets and schedule maintenance. I also proposed QR codes for identifying equipment and GPS checks for verifying where technicians filed reports.
 
-### Databases
+Flutter, React, Spring Boot, PostgreSQL, MongoDB, Redis, NATS, Docker
 
-[![Databases](https://skillicons.dev/icons?i=mysql,postgres,mongodb)](https://skillicons.dev)
+Management app · Technician app · Backend · Authentication · Backend for frontend
+EduNex — Online Course Platform
+I built features that let learners subscribe to courses, track their progress and receive certificates automatically. I also integrated authentication and payments across the platform’s services.
 
-### AI & Computer Vision
+Next.js, Spring Boot, PostgreSQL, Keycloak, Stripe
 
-[![AI](https://skillicons.dev/icons?i=python,pytorch,opencv)](https://skillicons.dev)
+Student app · Admin app · Courses · Subscriptions · All repositories
+Banking System
+I built a web application that lets users sign in, manage their bank accounts and carry out transactions.
 
-### DevOps & Development Tools
-
-[![Tools](https://skillicons.dev/icons?i=docker,jenkins,ansible,git,github,linux,postman,vscode)](https://skillicons.dev)
-
----
-
-## Featured Projects
-
-### Real-Time Automated Pickleball Scoring System
-
-A dual-camera computer vision system for automated scoring,
-court detection and rule enforcement in pickleball.
-
-**Technologies:** Python, PyTorch, OpenCV, YOLO
-
-[View Repository](https://github.com/indunil-k/Good-Pickleball)
-
-### TermiteCom — Pest Control Management System
-
-A multi-branch business management platform covering customer
-management, inspections, job scheduling, invoicing and payments.
-
-**Technologies:** React, Node.js, Express.js, PostgreSQL
-
-### ChessMind — Chess Analytics Engine
-
-A chess analytics application that evaluates games, identifies
-mistakes and discovers recurring player weaknesses using
-Stockfish and game analysis algorithms.
-
-**Technologies:** Python, Stockfish, python-chess
-
-### EduNex Academy
-
-A web-based education management platform supporting
-academic and administrative operations.
-
----
-
-## Currently Learning
-
-- AI Engineering and Retrieval-Augmented Generation (RAG)
-- Cloud Infrastructure and AWS
-- Kubernetes and CI/CD
-- Distributed Systems and System Design
-
----
-
-## Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/adeepa-shashiprabhath-4a8024309/)
+React, Node.js, Express, MySQL
+Side project · ChessMind uses Stockfish to spot recurring mistakes across chess games.
+Connect With Me
+- LinkedIn
