@@ -1,48 +1,30 @@
 <h1 align="center">Hi 👋, I'm Adeepa Perera</h1>
-<h3 align="center">Software Engineering | Full-Stack Development | AI &amp; Computer Vision</h3><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;pause=1400&amp;color=3282C8&amp;center=true&amp;vCenter=true&amp;width=540&amp;height=48&amp;lines=Welcome+to+my+GitHub!;I+build+web+apps+with+React+and+Spring+Boot.;I+use+computer+vision+to+score+pickleball." alt="I build web apps and use computer vision to score pickleball." />
-</p>🚀 About Me
+<h3 align="center">Software Engineering | Full-Stack Development | AI &amp; Computer Vision</h3>🚀 About Me
 I’m a Computer Science & Engineering undergraduate at the University of Moratuwa in Sri Lanka. I build web applications with React, Spring Boot and Node.js.
 
 At SenzMate, I worked on SenzAgro’s backend services and React dashboards. I also helped automate deployments with Jenkins and Ansible.
 🛠️ Tech Stack & Tools
 Languages
 
-
-
-
+Java · JavaScript · Python · C++
 Backend & Integrations
 
-
-
-
-
+Spring Boot · Node.js · Express · Keycloak · Stripe
 Web & Mobile
 
-
-
+React · Next.js · Flutter
 Databases, Caching & ORM
 
-
-
-
-
+PostgreSQL · MySQL · MongoDB · Redis · Prisma
 AI & Computer Vision
 
-
-
-
+PyTorch · OpenCV · NumPy · YOLO
 Cloud & DevOps
 
-
-
-
-
+AWS · Docker · Kubernetes · Jenkins · Ansible
 Development Tools
 
-
-
-
+Git · GitHub · Bitbucket · Postman · Linux
 
 Engineering practices · REST API design, microservices, role-based access control, automated testing and CI/CD.
 
@@ -66,6 +48,6 @@ DeepLearning.AI & Stanford University
 - Supervised Machine Learning — Regression and Classification
 - Advanced Learning Algorithms
 🌐 Connect with Me
-
+LinkedIn · GitHub
 
 ⭐ Thanks for visiting my profile!
